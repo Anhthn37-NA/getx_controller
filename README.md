@@ -1,4 +1,4 @@
-# api_code
+# getx_controller
 
 A new Flutter project.
 
